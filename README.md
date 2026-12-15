@@ -1,23 +1,23 @@
-# Hi, I'm Olivier 👋
+# Hi, I'm Olivier!
 
 I'm a Master's student in Artificial Intelligence at the University of Amsterdam. I want to use AI/ML to tackle real problems, specifically focussing on the research side.
-### 🧠 A bit about my background
+### My background
 
-I am currently persuing a **MSc Artificial Intelligence at the Unversity of Amsterdam**, averaging **8.3/10** where I also got my **BSc in Artificial Intelligence**. Along the way I've gone deep into computer vision, medical imaging, deep learning, NLP and interpretability.
+I am currently persuing a **MSc Artificial Intelligence at the Unversity of Amsterdam**, averaging **8.3/10** building on my **BSc in Artificial Intelligence**. Along the way I've gone deep into computer vision, medical imaging, deep learning, information retrieval, NLP and interpretability.
 
 My BSc thesis grew into my first publication. I'm the first author of [**PA OmniNet**](https://doi.org/10.1016/j.pacs.2025.100740), published in *Photoacoustics* (Elsevier), which is a network that reconstructs medical images from new scanner setups without needing to be retrained. More about it below.
 
-### 🔭 What I'm working on
+### What I'm working on
 
-For my **MSc thesis** I'll be working on **multi-rater medical image segmentation** for radiotherapy planning. Experts contouring the same structure on MRI often draw different boundaries, so a contour is one expert's opinion rather than ground truth. Instead of treating these differences as noise, I want to model them: I'll train one network per clinician and combine them into a "virtual panel", whose disagreement shows where a contour is uncertain and needs review.
+For my **MSc thesis** I'll be working on **multi-rater medical image segmentation** for radiotherapy. Experts contouring the same structure on MRI often draw different boundaries, so a contour is one expert's opinion rather than ground truth. Instead of treating these differences as noise, I want to model them: I'll train one network per clinician and combine them into a "virtual panel", whose disagreement shows where a contour is uncertain and needs review.
 
-### ⚙️ From research to production
+### From research to production
 
-I do not just build models, I can get them into the real world too. During my MSc I've worked on production-ready ML systems: data pipelines with **Airflow** and **PySpark**, experiment tracking with **MLflow**, serving models with **FastAPI** and **Flask**, packaging everything in **Docker** and **Kubernetes**, and keeping an eye on it with **Prometheus** and **Grafana**. All of that is backed by CI/CD in **GitHub Actions**.
+I do not just build models, I can get them into the real world too. During my MSc I've worked on production-ready ML systems: data pipelines with **Airflow** and **PySpark**, experiment tracking with **MLflow**, serving models with **FastAPI** and **Flask**, packaging everything in **Docker** and **Kubernetes**, and keeping an eye on it with **Prometheus** and **Grafana**. All of that is backed by CI/CD in **GitHub Actions**. Check out the [**repo!**]([https://doi.org/10.1016/j.pacs.2025.100740](https://github.com/olivierstam4/metro_apu_failure))
 
-💼 **I'm graduating in summer 2027 and looking for a full-time ML/AI role.** If you're working on something interesting, I'd love to hear about it!
+**I'm graduating in summer 2027 and looking for a full-time ML/AI role.** If you're working on something interesting, I'd love to hear about it!
 
-### 📄 Research
+### Research
 
 **[PA OmniNet: Retraining-Free Photoacoustic Image Reconstruction](https://doi.org/10.1016/j.pacs.2025.100740)** · *Photoacoustics*, 2025
 
@@ -27,11 +27,11 @@ Reconstruction networks usually break when the imaging setup changes, so each ne
 - In **66%** of test cases it beat U-Nets trained specifically on the target dataset
 - Tested on synthetic data and on in vivo mouse and human images
 
-**Interests:** Computer Vision · Medical Imaging · Image Reconstruction · Model Generalization · Few-Shot Learning · Interpretability · MLOps · Time-Series · Fraud Detection
+**Interests:** Computer Vision · Medical Imaging · Image Reconstruction · Model Generalization · Few-Shot Learning · Interpretability · MLOps · Time-Series · Fraud Detection · Information Retrieval
 
 ---
 
-### 🛠️ Tools I use
+### Tools I use
 
 **Language**
 
@@ -73,9 +73,9 @@ Reconstruction networks usually break when the imaging setup changes, so each ne
 
 ---
 
-### 📫 How to reach me
+### How to reach me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Olivier_Stam-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olivier-stam-1a045b293)
 [![Email](https://img.shields.io/badge/Email-olivier.j.m.stam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olivier.j.m.stam@gmail.com)
 
-📍 Amsterdam, Netherlands · 🗣️ Dutch (native), English (fluent), Norwegian (B2)
+Currently I live in Amsterdam, Netherlands · Dutch (native), English (fluent), Norwegian (B2)
