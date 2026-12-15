@@ -13,7 +13,7 @@ For my **MSc thesis** I'll be working on **multi-rater medical image segmentatio
 
 ### From research to production
 
-I do not just build models, I can get them into the real world too. During my MSc I've worked on production-ready ML systems: data pipelines with **Airflow** and **PySpark**, experiment tracking with **MLflow**, serving models with **FastAPI** and **Flask**, packaging everything in **Docker** and **Kubernetes**, and keeping an eye on it with **Prometheus** and **Grafana**. All of that is backed by CI/CD in **GitHub Actions**. Check out the [**repo!**]([https://doi.org/10.1016/j.pacs.2025.100740](https://github.com/olivierstam4/metro_apu_failure))
+I do not just build models, I can get them into the real world too. During my MSc I've worked on production-ready ML systems: data pipelines with **Airflow** and **PySpark**, experiment tracking with **MLflow**, serving models with **FastAPI** and **Flask**, packaging everything in **Docker** and **Kubernetes**, and keeping an eye on it with **Prometheus** and **Grafana**. All of that is backed by CI/CD in **GitHub Actions**. Check out the [**repo!**](https://github.com/olivierstam4/metro_apu_failure)
 
 **I'm graduating in summer 2027 and looking for a full-time ML/AI role.** If you're working on something interesting, I'd love to hear about it!
 
